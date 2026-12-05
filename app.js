@@ -129,7 +129,7 @@ function decodeCsv(input) {
 }
 
 async function loadCatalog() {
-  const current = await fetchJson("./catalog.json");
+  const current = await fetchJson("./catalog.json?v=telepub-locations");
   const bars = current.bars;
   if (!Array.isArray(bars)) throw new Error("Invalid catalog");
   let live;
