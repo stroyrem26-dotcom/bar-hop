@@ -144,3 +144,10 @@ h2 { font-family: Georgia, serif; font-weight: 500; font-size: clamp(1.45rem, 3v
 
 .yandex-map-logo.leaflet-control { margin: 0; display: block; }
 .yandex-map-logo img { display: block; width: 88px; height: auto; }
+
+.top-actions { display: inline-flex; align-items: center; gap: 6px; }
+.home-shortcut { background: #211b12; font: inherit; font-size: .9rem; white-space: nowrap; }
+@media (max-width: 420px) {
+  .top-row { gap: 6px; flex-wrap: wrap; }
+  .top-actions .channel { padding-inline: 8px; }
+}

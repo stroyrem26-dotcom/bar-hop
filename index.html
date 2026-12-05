@@ -6,12 +6,14 @@
   <meta name="theme-color" content="#080808">
   <meta name="description" content="Бар-хоппинг — гид по барам Москвы. Найдите место на вечер и постройте пеший маршрут.">
   <title>Бар-хоппинг — гид по барам Москвы</title>
-  <link rel="icon" href="./wsh-mark.svg">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="manifest" href="./app.webmanifest">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-  <link rel="stylesheet" href="./style.css?v=yandex-tiles">
+  <link rel="stylesheet" href="./style.css?v=home-shortcut">
   <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
-  <script src="./app.js?v=yandex-tiles" defer></script>
+  <script src="./app.js?v=home-shortcut" defer></script>
 </head>
 <body>
   <svg width="0" height="0" aria-hidden="true" class="icon-definitions">
@@ -25,9 +27,18 @@
         <img src="./wsh-mark.svg" alt="" width="35" height="35">
         <span>Бар-хоппинг</span>
       </a>
-      <a class="channel" href="https://t.me/HoppingBar" data-telegram>Канал</a>
+      <div class="top-actions">
+        <button class="channel home-shortcut" id="home-shortcut" type="button">На экран</button>
+        <a class="channel" href="https://t.me/HoppingBar" data-telegram>Канал</a>
+      </div>
     </div>
   </header>
+  <dialog class="demo-info" id="home-help" aria-labelledby="home-help-title">
+    <h2 id="home-help-title">Добавить на главный экран</h2>
+    <p id="home-help-text"></p>
+    <p><a class="secondary" id="home-browser" href="./" target="_blank" rel="noopener noreferrer" hidden>Открыть в браузере</a></p>
+    <form method="dialog"><button class="secondary">Закрыть</button></form>
+  </dialog>
   <main class="wrap">
     <section class="intro" aria-labelledby="hero-title">
       <div class="intro-text">

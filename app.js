@@ -9,6 +9,63 @@ if (telegram?.initData) {
 }
 
 const byId = (id) => document.getElementById(id);
+
+let installPrompt;
+window.addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  installPrompt = event;
+});
+
+const shortcut = byId("home-shortcut");
+const supportsTelegramShortcut = telegram?.initData && telegram.isVersionAtLeast?.("8.0")
+  && typeof telegram.addToHomeScreen === "function";
+let telegramShortcutStatus;
+if (supportsTelegramShortcut) {
+  telegram.onEvent("homeScreenChecked", ({ status }) => {
+    telegramShortcutStatus = status;
+    if (status === "added") shortcut.hidden = true;
+  });
+  telegram.onEvent("homeScreenAdded", () => { shortcut.hidden = true; });
+  telegram.checkHomeScreenStatus?.();
+}
+if (matchMedia("(display-mode: standalone)").matches || navigator.standalone === true) {
+  shortcut.hidden = true;
+}
+window.addEventListener("appinstalled", () => { shortcut.hidden = true; });
+
+byId("home-browser").addEventListener("click", (event) => {
+  if (!telegram?.initData || !telegram.openLink) return;
+  event.preventDefault();
+  telegram.openLink(event.currentTarget.href);
+});
+shortcut.addEventListener("click", async () => {
+  if (supportsTelegramShortcut && telegramShortcutStatus !== "unsupported") {
+    try {
+      telegram.addToHomeScreen();
+      return;
+    } catch {
+      // Some clients expose the method but cannot install a shortcut.
+    }
+  }
+  if (installPrompt) {
+    const prompt = installPrompt;
+    installPrompt = null;
+    try {
+      await prompt.prompt();
+      return;
+    } catch {
+      // Keep browser instructions available if the native prompt fails.
+    }
+  }
+  const ios = /iPad|iPhone|iPod/.test(navigator.userAgent)
+    || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const inTelegram = Boolean(telegram?.initData);
+  byId("home-help-text").textContent = (inTelegram ? "Откройте гид во внешнем браузере. " : "")
+    + (ios ? "В Safari нажмите «Поделиться», затем «На экран Домой»."
+      : "В меню браузера выберите «Добавить на главный экран» или «Установить приложение».");
+  byId("home-browser").hidden = !inTelegram;
+  byId("home-help").showModal();
+});
 const catalog = {
   bars: [],
   category: "",
