@@ -318,10 +318,38 @@ function switchView(view, scroll = false) {
 function ensureMap() {
   if (mapState.map || !window.L) return;
   mapState.map = L.map("map").setView([55.7558, 37.6176], 12);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  const openStreetMap = () => {
+    return L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> · <a href="https://www.openstreetmap.org/fixthemap" target="_blank">Исправить карту</a>',
-  }).addTo(mapState.map);
+  });
+  };
+  const source = byId("map").dataset.tilesUrl;
+  if (source) {
+    const map = mapState.map;
+    const yandex = L.tileLayer(source, { maxZoom: 19, referrerPolicy: "strict-origin-when-cross-origin" });
+    const logo = L.control({ position: "bottomleft" });
+    logo.onAdd = () => {
+      const link = L.DomUtil.create("a", "yandex-map-logo");
+      link.href = "https://yandex.ru/maps/";
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      const image = L.DomUtil.create("img", "", link);
+      image.src = "./yandex-map-logo.svg";
+      image.alt = "Яндекс Карты";
+      L.DomEvent.disableClickPropagation(link);
+      return link;
+    };
+    yandex.once("tileerror", () => {
+      logo.remove();
+      map.removeLayer(yandex);
+      openStreetMap().addTo(map);
+    });
+    logo.addTo(map);
+    yandex.addTo(map);
+  } else {
+    openStreetMap().addTo(mapState.map);
+  }
   mapState.layer = L.layerGroup().addTo(mapState.map);
   mapState.map.on("click", ({ latlng }) => {
     if (!mapState.picking || !catalog.selected) return;

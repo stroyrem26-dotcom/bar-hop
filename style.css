@@ -141,3 +141,6 @@ h2 { font-family: Georgia, serif; font-weight: 500; font-size: clamp(1.45rem, 3v
 
 .card-actions > :not([hidden]) { justify-content: center; white-space: nowrap; }
 .demo-card .card-actions > :not([hidden]) { padding-inline: clamp(4px, 1.8vw, 12px); font-size: clamp(.75rem, 3.75vw, .9rem); }
+
+.yandex-map-logo.leaflet-control { margin: 0; display: block; }
+.yandex-map-logo img { display: block; width: 88px; height: auto; }

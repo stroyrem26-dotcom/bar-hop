@@ -8,10 +8,10 @@
   <title>Бар-хоппинг — гид по барам Москвы</title>
   <link rel="icon" href="./wsh-mark.svg">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-  <link rel="stylesheet" href="./style.css?v=compact-card-actions">
+  <link rel="stylesheet" href="./style.css?v=yandex-tiles">
   <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
-  <script src="./app.js?v=telepub-import" defer></script>
+  <script src="./app.js?v=yandex-tiles" defer></script>
 </head>
 <body>
   <svg width="0" height="0" aria-hidden="true" class="icon-definitions">
@@ -66,7 +66,7 @@
               <button id="show-all" class="quiet" type="button">Все точки</button>
             </div>
           </div>
-          <div id="map" aria-label="Интерактивная карта баров Москвы"></div>
+          <div id="map" data-tiles-url="https://wsh-barhop-tiles.stroyrem26.workers.dev/tiles/{z}/{x}/{y}.png" aria-label="Интерактивная карта баров Москвы"></div>
           <p id="position-status" class="location-note" role="status"></p>
           <div id="route-panel" class="route-panel">
             <div class="route-information">
