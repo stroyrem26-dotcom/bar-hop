@@ -541,6 +541,665 @@
       "lat": 55.765645,
       "lon": 37.609281,
       "post": ""
+    },
+    {
+      "id": "telepub-37",
+      "name": "Sangre Fresca",
+      "district": "Пресненский",
+      "address": "Ермолаевский переулок, 10/7",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Мексиканская кухня и коктейли на агавовых дистиллятах.",
+      "lat": null,
+      "lon": null,
+      "post": "https://t.me/HoppingBar/120"
+    },
+    {
+      "id": "telepub-38",
+      "name": "Автомойка",
+      "district": "Басманный",
+      "address": "Старосадский переулок, 3, стр. 2",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Бар с бетонным интерьером и пиццей.",
+      "lat": null,
+      "lon": null,
+      "post": "https://t.me/HoppingBar/122"
+    },
+    {
+      "id": "telepub-39",
+      "name": "Скрепка",
+      "district": "Басманный",
+      "address": "Девяткин переулок, 7",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Городское кафе с вином по бокалам.",
+      "lat": null,
+      "lon": null,
+      "post": "https://t.me/HoppingBar/124"
+    },
+    {
+      "id": "telepub-40",
+      "name": "Carniceria Vino",
+      "district": "Таганский",
+      "address": "Солянка, 1/2, стр. 1",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Винный бар и мясная лавка на Солянке.",
+      "lat": null,
+      "lon": null,
+      "post": "https://t.me/HoppingBar/126"
+    },
+    {
+      "id": "telepub-41",
+      "name": "May",
+      "district": "Тверской",
+      "address": "4-я Тверская-Ямская улица, 6/12",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Камерное бистро в районе Тверских-Ямских.",
+      "lat": null,
+      "lon": null,
+      "post": "https://t.me/HoppingBar/128"
+    },
+    {
+      "id": "telepub-42",
+      "name": "Big Wine Freaks",
+      "district": "Пресненский",
+      "address": "Большая Никитская улица, 62/3",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Винный бар с биодинамическими винами.",
+      "lat": null,
+      "lon": null,
+      "post": "https://t.me/HoppingBar/130"
+    },
+    {
+      "id": "telepub-43",
+      "name": "Тото",
+      "district": "Тверской",
+      "address": "Столешников переулок, 7, стр. 3",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Винный бар во дворе Столешникова переулка.",
+      "lat": null,
+      "lon": null,
+      "post": "https://t.me/HoppingBar/132"
+    },
+    {
+      "id": "telepub-44",
+      "name": "Винный факультет",
+      "district": "Басманный",
+      "address": "Большой Трёхсвятительский переулок, 2/1, стр. 1",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Винный бар с интерьером в духе советской коммуналки.",
+      "lat": null,
+      "lon": null,
+      "post": "https://t.me/HoppingBar/134"
+    },
+    {
+      "id": "telepub-45",
+      "name": "Riesling Boyz",
+      "district": "Мещанский",
+      "address": "Сретенка, 16/2",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Винный бар с рислингами и винилом.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-50",
+      "name": "Ginstitute",
+      "district": "Таганский",
+      "address": "Солянка, 1/2, стр. 1",
+      "categories": [
+        "Коктейли"
+      ],
+      "summary": "Бар с коктейлями на собственном джине.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-52",
+      "name": "The Nest",
+      "district": "Мещанский",
+      "address": "Сретенский бульвар, 1, корп. 4",
+      "categories": [
+        "Музыка",
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Площадка со сценой и отдельным залом для ужинов.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-54",
+      "name": "Bijou",
+      "district": "Тверской",
+      "address": "2-я Брестская улица, 39, стр. 3",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Французское бистро с барной картой.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-57",
+      "name": "Perepel",
+      "district": "Тверской",
+      "address": "Садовая-Каретная улица, 18",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Русская кухня и напитки российских производителей.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-59",
+      "name": "Olluco",
+      "district": "Красносельский",
+      "address": "Даев переулок, 19",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Ресторан с перуанской кухней и авторскими коктейлями.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-62",
+      "name": "Практика by Darvin",
+      "district": "Пресненский",
+      "address": "Большая Грузинская улица, 37, стр. 2",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Винный бар с закусками к бокалу.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-64",
+      "name": "Культура",
+      "district": "Таганский",
+      "address": "Солянка, 4, стр. 4",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Лаунж-бар с кухней и коктейлями.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-67",
+      "name": "Wine & Crab",
+      "district": "Тверской",
+      "address": "Никольская улица, 19–21/1",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Ресторан с крабовым меню и винной картой.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-70",
+      "name": "Leveldva",
+      "district": "Пресненский",
+      "address": "Большая Никитская улица, 12",
+      "categories": [
+        "Коктейли",
+        "Музыка"
+      ],
+      "summary": "Бар при «Угольке» с музыкальной программой.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-81",
+      "name": "TABI",
+      "district": "Таганский",
+      "address": "Солянка, 1/2",
+      "categories": [
+        "Кухня",
+        "Музыка"
+      ],
+      "summary": "Изакая и аудио-бар на Солянке.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-83",
+      "name": "Ровесник",
+      "district": "Тверской",
+      "address": "Малый Гнездниковский переулок, 9",
+      "categories": [
+        "Коктейли",
+        "Музыка"
+      ],
+      "summary": "Трёхэтажный бар с комнатами для встреч и событий.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-86",
+      "name": "Винный базар на Комсомольском",
+      "district": "Хамовники",
+      "address": "Комсомольский проспект, 14/1, корп. 2",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Винный бар с закусками и дегустациями.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-89",
+      "name": "RULE Taproom",
+      "district": "Арбат",
+      "address": "Староваганьковский переулок, 19, стр. 7",
+      "categories": [
+        "Крафтовое пиво"
+      ],
+      "summary": "Тапрум с крафтовым пивом на кранах и в бутылках.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-92",
+      "name": "BRODO Bar & Kitchen",
+      "district": "Тверской",
+      "address": "Петровский бульвар, 2",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Авторские коктейли и полноценная кухня.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-94",
+      "name": "Профсоюз",
+      "district": "Тверской",
+      "address": "Новослободская улица, 16А",
+      "categories": [
+        "Коктейли",
+        "Музыка",
+        "Кухня"
+      ],
+      "summary": "Несколько баров, кухня и танцпол.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-97",
+      "name": "Пешка",
+      "district": "Мещанский",
+      "address": "Рождественский бульвар, 10/7, стр. 1",
+      "categories": [
+        "Кухня",
+        "Коктейли"
+      ],
+      "summary": "Бистро и шахматный клуб.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-100",
+      "name": "Клава",
+      "district": "Тверской",
+      "address": "Петровка, 20/1",
+      "categories": [
+        "Коктейли",
+        "Музыка"
+      ],
+      "summary": "Бар на Петровке для встреч у стойки.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-101",
+      "name": "Black Swan",
+      "district": "Таганский",
+      "address": "Солянка, 1/2, стр. 1",
+      "categories": [
+        "Пиво",
+        "Кухня"
+      ],
+      "summary": "Паб с отдельной «Тайной комнатой».",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-104",
+      "name": "Румяны / Blush",
+      "district": "Красносельский",
+      "address": "Даев переулок, 2",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Винный бар с розе и сезонными закусками.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-107",
+      "name": "Киану",
+      "district": "Пресненский",
+      "address": "Малая Бронная улица, 28",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Неоазиатская кухня и авторские коктейли.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-109",
+      "name": "Шаляпин",
+      "district": "Тверской",
+      "address": "Театральный проезд, 2",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Лобби-бар отеля «Метрополь».",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-111",
+      "name": "16 Тонн",
+      "district": "Пресненский",
+      "address": "Пресненский Вал, 6, стр. 1",
+      "categories": [
+        "Музыка",
+        "Пиво",
+        "Кухня"
+      ],
+      "summary": "Паб и концертный клуб у метро «Улица 1905 года».",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-113",
+      "name": "Моя пьяная бабушка летит в Сингапур",
+      "district": "Пресненский",
+      "address": "Большая Никитская улица, 14",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Коктейльный бар с димсамами и лапшой.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-115",
+      "name": "Китайский Лётчик Джао Да",
+      "district": "Басманный",
+      "address": "Лубянский проезд, 25, стр. 1",
+      "categories": [
+        "Музыка",
+        "Кухня"
+      ],
+      "summary": "Камерный концертный клуб с баром и кухней.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-117",
+      "name": "Белуга",
+      "district": "Тверской",
+      "address": "Моховая улица, 15/1, стр. 1",
+      "categories": [
+        "Кухня",
+        "Коктейли"
+      ],
+      "summary": "Ресторан в «Национале» с отдельным икорным разделом.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-119",
+      "name": "Do Not Disturb",
+      "district": "Тверской",
+      "address": "Петровка, 20/1",
+      "categories": [
+        "Коктейли",
+        "Камерный бар"
+      ],
+      "summary": "Коктейльный бар с интерьером кабинета.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-122",
+      "name": "Lobo Loko",
+      "district": "Тверской",
+      "address": "Большая Дмитровка, 32, стр. 2",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Бар с текилой и мексиканской кухней.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-125",
+      "name": "Beer Happens",
+      "district": "Мещанский",
+      "address": "Сретенка, 26/1",
+      "categories": [
+        "Пиво",
+        "Кухня"
+      ],
+      "summary": "Пивной бар с полноценной кухней.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-127",
+      "name": "Чиж и Ко",
+      "district": "Басманный",
+      "address": "Улица Фридриха Энгельса, 20, стр. 1",
+      "categories": [
+        "Музыка",
+        "Кухня"
+      ],
+      "summary": "Бар с ресторанным меню и живыми концертами.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-136",
+      "name": "Огни",
+      "district": "Басманный",
+      "address": "Большой Спасоглинищевский переулок, 3, стр. 8",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Бар с бильярдом и детройтской пиццей.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-139",
+      "name": "Пробка",
+      "district": "Тверской",
+      "address": "Цветной бульвар, 2",
+      "categories": [
+        "Вино",
+        "Кухня"
+      ],
+      "summary": "Итальянская кухня и винная карта.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-141",
+      "name": "Собрание 19",
+      "district": "Басманный",
+      "address": "Подколокольный переулок, 4, стр. 4",
+      "categories": [
+        "Коктейли",
+        "Камерный бар"
+      ],
+      "summary": "Коктейльный бар с длинной стойкой на 19 мест.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-144",
+      "name": "Neon Monkey",
+      "district": "Тверской",
+      "address": "Большая Дмитровка, 32, стр. 2",
+      "categories": [
+        "Коктейли",
+        "Кухня",
+        "Музыка"
+      ],
+      "summary": "Тайская кухня, коктейли и музыка.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-146",
+      "name": "Горыныч",
+      "district": "Мещанский",
+      "address": "Рождественский бульвар, 1",
+      "categories": [
+        "Кухня",
+        "Коктейли"
+      ],
+      "summary": "Ресторан с кухней на открытом огне.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-149",
+      "name": "Room#5",
+      "district": "Тверской",
+      "address": "Большая Дмитровка, 32, стр. 1",
+      "categories": [
+        "Коктейли",
+        "Камерный бар"
+      ],
+      "summary": "Камерное коктейльное пространство.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-152",
+      "name": "Китайская грамота",
+      "district": "Мещанский",
+      "address": "Сретенка, 1",
+      "categories": [
+        "Кухня",
+        "Коктейли"
+      ],
+      "summary": "Китайский ресторан с барной картой.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-154",
+      "name": "НаСтеньКа",
+      "district": "Басманный",
+      "address": "Лубянский проезд, 25, стр. 2",
+      "categories": [
+        "Пиво",
+        "Коктейли"
+      ],
+      "summary": "Бар с настойками, сидром и коктейлями.",
+      "lat": null,
+      "lon": null,
+      "post": ""
+    },
+    {
+      "id": "telepub-157",
+      "name": "Космохомяк",
+      "district": "Тверской",
+      "address": "Большая Дмитровка, 32, стр. 2",
+      "categories": [
+        "Коктейли"
+      ],
+      "summary": "Бар с авторскими напитками и необычной подачей.",
+      "lat": null,
+      "lon": null,
+      "post": ""
     }
   ]
 }

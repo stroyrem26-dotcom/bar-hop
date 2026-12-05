@@ -65,12 +65,16 @@ function barOkrug(bar) {
   return okrugByDistrict.get(normalize(bar.district).replace(/^район\s+/, ""));
 }
 
+function hasCoordinates(bar) {
+  return Number.isFinite(bar.lat) && bar.lat >= 55.4 && bar.lat <= 56
+    && Number.isFinite(bar.lon) && bar.lon >= 37.1 && bar.lon <= 38;
+}
+
 function validBar(bar) {
   return bar && ["id", "name", "address", "district", "summary"].every((key) => typeof bar[key] === "string" && bar[key].trim())
     && Array.isArray(bar.categories) && bar.categories.length > 0
     && bar.categories.every((tag) => typeof tag === "string" && tag.trim())
-    && Number.isFinite(bar.lat) && bar.lat >= 55.4 && bar.lat <= 56
-    && Number.isFinite(bar.lon) && bar.lon >= 37.1 && bar.lon <= 38
+    && (hasCoordinates(bar) || (bar.lat === null && bar.lon === null))
     && (bar.post === "" || /^https:\/\/t\.me\/HoppingBar\/[1-9]\d*$/i.test(bar.post));
 }
 
@@ -124,12 +128,13 @@ function decodeCsv(input) {
   return rows.filter((record) => record[11]?.toUpperCase() === "TRUE").map((record) => {
     const [id, name, district, address, tags, summary, lat, lon, post] = record;
     return { id, name, district, address, categories: tags.split(",").map((value) => value.trim()).filter(Boolean),
-      summary, lat: Number(lat.replace(",", ".")), lon: Number(lon.replace(",", ".")), post };
+      summary, lat: lat.trim() ? Number(lat.replace(",", ".")) : null,
+      lon: lon.trim() ? Number(lon.replace(",", ".")) : null, post };
   });
 }
 
 async function loadCatalog() {
-  const current = await fetchJson("./catalog.json?v=telepub-locations");
+  const current = await fetchJson("./catalog.json?v=telepub-import");
   const bars = current.bars;
   if (!Array.isArray(bars)) throw new Error("Invalid catalog");
   let live;
@@ -155,7 +160,7 @@ async function loadCatalog() {
     bar.id, { ...bar, okrug: barOkrug(bar) },
   ]));
   for (const bar of bars) {
-    if (bar.post === "" && validBar(bar) && !byBarId.has(bar.id)) {
+    if (bar.post === "" && hasCoordinates(bar) && validBar(bar) && !byBarId.has(bar.id)) {
       byBarId.set(bar.id, { ...bar, okrug: barOkrug(bar) });
     }
   }
@@ -257,7 +262,18 @@ function createCard(bar, forMap = false) {
     const review = query(".read");
     if (bar.post) review.href = bar.post;
     else review.hidden = true;
-    query(".locate").addEventListener("click", () => selectBar(bar, true));
+    const locate = query(".locate");
+    if (hasCoordinates(bar)) {
+      locate.addEventListener("click", () => selectBar(bar, true));
+    } else {
+      const mapLink = document.createElement("a");
+      mapLink.className = locate.className;
+      mapLink.textContent = locate.textContent;
+      mapLink.href = "https://yandex.ru/maps/?text=" + encodeURIComponent("Москва, " + bar.name + ", " + bar.address);
+      mapLink.target = "_blank";
+      mapLink.rel = "noopener noreferrer";
+      locate.replaceWith(mapLink);
+    }
   }
   query(".tags").replaceChildren(...bar.categories.slice(0, 2).map((tag) => {
     const label = document.createElement("span");
@@ -317,15 +333,16 @@ function ensureMap() {
 }
 
 function fitMap() {
-  if (mapState.map && catalog.bars.length) mapState.map.fitBounds(
-    catalog.bars.map((bar) => [bar.lat, bar.lon]), { padding: [24, 24], maxZoom: 15 },
+  const barsWithCoordinates = catalog.bars.filter(hasCoordinates);
+  if (mapState.map && barsWithCoordinates.length) mapState.map.fitBounds(
+    barsWithCoordinates.map((bar) => [bar.lat, bar.lon]), { padding: [24, 24], maxZoom: 15 },
   );
 }
 
 function renderPins() {
   if (!mapState.layer) return;
   mapState.layer.clearLayers();
-  const bars = catalog.bars;
+  const bars = catalog.bars.filter(hasCoordinates);
   const overlaps = new Map();
   for (const bar of bars) {
     const key = [bar.lat.toFixed(5), bar.lon.toFixed(5)].join(",");
