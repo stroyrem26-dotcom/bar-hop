@@ -374,7 +374,8 @@ function switchView(view, scroll = false) {
 
 function ensureMap() {
   if (mapState.map || !window.L) return;
-  mapState.map = L.map("map").setView([55.7558, 37.6176], 12);
+  mapState.map = L.map("map", { attributionControl: false }).setView([55.7558, 37.6176], 12);
+  L.control.attribution({ prefix: false }).addTo(mapState.map);
   const openStreetMap = () => {
     return L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
