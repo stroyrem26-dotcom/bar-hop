@@ -71,7 +71,7 @@ function validBar(bar) {
     && bar.categories.every((tag) => typeof tag === "string" && tag.trim())
     && Number.isFinite(bar.lat) && bar.lat >= 55.4 && bar.lat <= 56
     && Number.isFinite(bar.lon) && bar.lon >= 37.1 && bar.lon <= 38
-    && /^https:\/\/t\.me\/HoppingBar\/[1-9]\d*$/i.test(bar.post);
+    && (bar.post === "" || /^https:\/\/t\.me\/HoppingBar\/[1-9]\d*$/i.test(bar.post));
 }
 
 async function fetchJson(url, timeout = 7000) {
@@ -154,6 +154,11 @@ async function loadCatalog() {
   const byBarId = new Map((live ?? bars).filter(validBar).map((bar) => [
     bar.id, { ...bar, okrug: barOkrug(bar) },
   ]));
+  for (const bar of bars) {
+    if (bar.post === "" && validBar(bar) && !byBarId.has(bar.id)) {
+      byBarId.set(bar.id, { ...bar, okrug: barOkrug(bar) });
+    }
+  }
   catalog.bars = [...byBarId.values()];
 }
 
@@ -249,7 +254,9 @@ function createCard(bar, forMap = false) {
       query(".card-actions").append(link);
     }
   } else {
-    query(".read").href = bar.post;
+    const review = query(".read");
+    if (bar.post) review.href = bar.post;
+    else review.hidden = true;
     query(".locate").addEventListener("click", () => selectBar(bar, true));
   }
   query(".tags").replaceChildren(...bar.categories.slice(0, 2).map((tag) => {

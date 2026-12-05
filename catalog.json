@@ -5,8 +5,8 @@
     {
       "id": "segreto",
       "name": "Segreto Bar",
-      "address": "Благовещенский пер., 10с2",
       "district": "Тверской",
+      "address": "Благовещенский пер., 10с2",
       "categories": [
         "Коктейли",
         "Камерный бар"
@@ -14,16 +14,13 @@
       "summary": "Камерный коктейльный бар с отсылками к итальянской барной традиции.",
       "lat": 55.767499,
       "lon": 37.598591,
-      "post": "https://t.me/HoppingBar/104",
-      "source": "https://segretobar.ru/segreto-bar",
-      "telepub_id": "Б29",
-      "active": true
+      "post": "https://t.me/HoppingBar/104"
     },
     {
       "id": "silencio",
       "name": "Silencio",
-      "address": "ул. Солянка, 1/2с1",
       "district": "Басманный",
+      "address": "ул. Солянка, 1/2с1",
       "categories": [
         "Коктейли",
         "Камерный бар"
@@ -31,16 +28,13 @@
       "summary": "Камерный бар на Солянке, специализирующийся на абсенте и коктейлях на его основе.",
       "lat": 55.754032,
       "lon": 37.637524,
-      "post": "https://t.me/HoppingBar/102",
-      "source": "https://yandex.com/maps/org/silencio/222743437241/",
-      "telepub_id": "Б28",
-      "active": true
+      "post": "https://t.me/HoppingBar/102"
     },
     {
       "id": "strelka",
       "name": "Стрелка",
-      "address": "Берсеневская наб., 14с5",
       "district": "Якиманка",
+      "address": "Берсеневская наб., 14с5",
       "categories": [
         "Коктейли",
         "Кухня",
@@ -49,16 +43,13 @@
       "summary": "Бар на Берсеневской набережной с террасой, коктейлями и сезонной кухней.",
       "lat": 55.742565,
       "lon": 37.609263,
-      "post": "https://t.me/HoppingBar/98",
-      "source": "https://barstrelka.com/bar",
-      "telepub_id": "Б27",
-      "active": true
+      "post": "https://t.me/HoppingBar/98"
     },
     {
       "id": "dff",
       "name": "Restaurant by Deep Fried Friends",
-      "address": "Яузская ул., 10/2с4",
       "district": "Таганский",
+      "address": "Яузская ул., 10/2с4",
       "categories": [
         "Коктейли",
         "Кухня",
@@ -67,16 +58,13 @@
       "summary": "Ресторан с коктейльной картой, верандой и программой музыкальных событий.",
       "lat": 55.74637,
       "lon": 37.646938,
-      "post": "https://t.me/HoppingBar/96",
-      "source": "https://www.deepfriedfriends.ru/restaurant",
-      "telepub_id": "Б26",
-      "active": true
+      "post": "https://t.me/HoppingBar/96"
     },
     {
       "id": "voda",
       "name": "Вода",
-      "address": "ул. Петровка, 17с7",
       "district": "Тверской",
+      "address": "ул. Петровка, 17с7",
       "categories": [
         "Коктейли",
         "Камерный бар"
@@ -84,16 +72,13 @@
       "summary": "Небольшой коктейльный бар во дворе на Петровке.",
       "lat": 55.764752,
       "lon": 37.615661,
-      "post": "https://t.me/HoppingBar/94",
-      "source": "https://yandex.com/maps/org/voda/199059190310/",
-      "telepub_id": "Б25",
-      "active": true
+      "post": "https://t.me/HoppingBar/94"
     },
     {
       "id": "veladora",
       "name": "Veladora",
-      "address": "ул. Покровка, 2/1с1",
       "district": "Басманный",
+      "address": "ул. Покровка, 2/1с1",
       "categories": [
         "Коктейли",
         "Кухня"
@@ -101,16 +86,13 @@
       "summary": "Мексиканский бар. Вход через арку со Старосадского переулка, затем налево и направо до конца двора.",
       "lat": 55.757947,
       "lon": 37.639114,
-      "post": "https://t.me/HoppingBar/92",
-      "source": "https://veladora.ru/",
-      "telepub_id": "Б24",
-      "active": true
+      "post": "https://t.me/HoppingBar/92"
     },
     {
       "id": "chainaya",
       "name": "Chainaya Tea & Cocktails",
-      "address": "1-я Тверская-Ямская ул., 29с1",
       "district": "Тверской",
+      "address": "1-я Тверская-Ямская ул., 29с1",
       "categories": [
         "Коктейли",
         "Камерный бар",
@@ -119,16 +101,13 @@
       "summary": "Камерный бар с коктейлями и блюдами китайской кухни. Для входа нужна бронь.",
       "lat": 55.776001,
       "lon": 37.585188,
-      "post": "https://t.me/HoppingBar/90",
-      "source": "https://chainaya.org/",
-      "telepub_id": "Б23",
-      "active": true
+      "post": "https://t.me/HoppingBar/90"
     },
     {
       "id": "noor",
       "name": "Noor Electro",
-      "address": "Тверская ул., 23с1",
       "district": "Тверской",
+      "address": "Тверская ул., 23с1",
       "categories": [
         "Коктейли",
         "Музыка"
@@ -136,16 +115,13 @@
       "summary": "Коктейльный бар на Тверской с музыкальной программой.",
       "lat": 55.766826,
       "lon": 37.600945,
-      "post": "https://t.me/HoppingBar/88",
-      "source": "https://noorbar.com/contacts",
-      "telepub_id": "Б22",
-      "active": true
+      "post": "https://t.me/HoppingBar/88"
     },
     {
       "id": "korobok",
       "name": "Коробок",
-      "address": "ул. Большая Дмитровка, 7/5с2",
       "district": "Тверской",
+      "address": "ул. Большая Дмитровка, 7/5с2",
       "categories": [
         "Коктейли",
         "Камерный бар"
@@ -153,10 +129,7 @@
       "summary": "Коктейльный бар White Rabbit Family под «Техникумом» на Большой Дмитровке.",
       "lat": 55.760849,
       "lon": 37.614743,
-      "post": "https://t.me/HoppingBar/86",
-      "source": "https://korobokmoscow.ru/",
-      "telepub_id": "Б21",
-      "active": true
+      "post": "https://t.me/HoppingBar/86"
     },
     {
       "id": "zhuravli",
@@ -170,10 +143,7 @@
       "summary": "Русский коктейльный бар во дворе Столешникова переулка. В карте работают с сезонными продуктами и локальными производителями.",
       "lat": 55.762906,
       "lon": 37.615273,
-      "post": "https://t.me/HoppingBar/84",
-      "source": "https://zhuravli.moscow/",
-      "telepub_id": "Б20",
-      "active": true
+      "post": "https://t.me/HoppingBar/84"
     },
     {
       "id": "mitzva",
@@ -187,10 +157,7 @@
       "summary": "Бар на Пятницкой с авторскими коктейлями и ближневосточной кухней.",
       "lat": 55.745498,
       "lon": 37.627032,
-      "post": "https://t.me/HoppingBar/82",
-      "source": "https://mitzva.bar/contact-en/",
-      "telepub_id": "Б19",
-      "active": true
+      "post": "https://t.me/HoppingBar/82"
     },
     {
       "id": "bambule",
@@ -204,10 +171,7 @@
       "summary": "Двухэтажный бар на Солянке с вином, аперитивными коктейлями и интерьером в духе Берлина.",
       "lat": 55.754031,
       "lon": 37.637524,
-      "post": "https://t.me/HoppingBar/80",
-      "source": "https://bambule.ru/",
-      "telepub_id": "Б18",
-      "active": true
+      "post": "https://t.me/HoppingBar/80"
     },
     {
       "id": "delicatessen",
@@ -222,10 +186,7 @@
       "summary": "Гастробар на Садовой с классическими коктейлями, вариациями на классику и вином по бокалам.",
       "lat": 55.772472,
       "lon": 37.610871,
-      "post": "https://t.me/HoppingBar/78",
-      "source": "https://delicatessen.bar/",
-      "telepub_id": "Б17",
-      "active": true
+      "post": "https://t.me/HoppingBar/78"
     },
     {
       "id": "alpaca",
@@ -239,10 +200,7 @@
       "summary": "Перуанская кухня, авторские коктейли и напитки на писко у Чистых прудов.",
       "lat": 55.759487,
       "lon": 37.641387,
-      "post": "https://t.me/HoppingBar/76",
-      "source": "https://alpaca.moscow/",
-      "telepub_id": "Б16",
-      "active": true
+      "post": "https://t.me/HoppingBar/76"
     },
     {
       "id": "hanky-3-7",
@@ -256,10 +214,7 @@
       "summary": "Коктейльный бар на Покровке с гонконгскими мотивами и акцентом на классику.",
       "lat": 55.759036,
       "lon": 37.639994,
-      "post": "https://t.me/HoppingBar/74",
-      "source": "https://hankybar.ru/",
-      "telepub_id": "Б15",
-      "active": true
+      "post": "https://t.me/HoppingBar/74"
     },
     {
       "id": "botafogo",
@@ -273,10 +228,7 @@
       "summary": "Бразильский бар в подвалах на Солянке. Вход через нижний этаж Black Swan.",
       "lat": 55.754031,
       "lon": 37.637524,
-      "post": "https://t.me/HoppingBar/72",
-      "source": "https://booking.resto.ru/w2/restoid_15956/partner_1/ean_",
-      "telepub_id": "Б14",
-      "active": true
+      "post": "https://t.me/HoppingBar/72"
     },
     {
       "id": "legendar",
@@ -290,10 +242,7 @@
       "summary": "Коктейльный бар с фольклорными мотивами. В том же пространстве работает дневное кафе «Легендарка».",
       "lat": 55.767302,
       "lon": 37.60673,
-      "post": "https://t.me/HoppingBar/70",
-      "source": "https://legendar.moscow/",
-      "telepub_id": "Б13",
-      "active": true
+      "post": "https://t.me/HoppingBar/70"
     },
     {
       "id": "padron",
@@ -308,10 +257,7 @@
       "summary": "Бар при ресторане пиренейской кухни. Удобно совместить коктейль с испано-португальским ужином.",
       "lat": 55.767221,
       "lon": 37.608284,
-      "post": "https://t.me/HoppingBar/68",
-      "source": "https://padron-rest.ru/",
-      "telepub_id": "Б12",
-      "active": true
+      "post": "https://t.me/HoppingBar/68"
     },
     {
       "id": "marie-laveau",
@@ -326,10 +272,7 @@
       "summary": "Новoорлеанский мотив в интерьере, авторские коктейли и креольская кухня на Петровке.",
       "lat": 55.768076,
       "lon": 37.61441,
-      "post": "https://t.me/HoppingBar/66",
-      "source": "https://www.marielaveau.bar/",
-      "telepub_id": "Б11",
-      "active": true
+      "post": "https://t.me/HoppingBar/66"
     },
     {
       "id": "urban-winery",
@@ -343,10 +286,7 @@
       "summary": "Ресторан при городской винодельне в исторической усадьбе, с винной картой и собственными винами.",
       "lat": 55.77025,
       "lon": 37.67039,
-      "post": "https://t.me/HoppingBar/64",
-      "source": "https://urbanwinery.ru/restaurant_uw",
-      "telepub_id": "Б10",
-      "active": true
+      "post": "https://t.me/HoppingBar/64"
     },
     {
       "id": "tomi",
@@ -360,10 +300,7 @@
       "summary": "Бар на Патриарших с итальянской кухней и коктейльной картой вокруг разных прочтений негрони.",
       "lat": 55.763322,
       "lon": 37.593983,
-      "post": "https://t.me/HoppingBar/62",
-      "source": "https://tomibar.ru/",
-      "telepub_id": "Б9",
-      "active": true
+      "post": "https://t.me/HoppingBar/62"
     },
     {
       "id": "insider",
@@ -377,16 +314,13 @@
       "summary": "Коктейльный бар на втором этаже комплекса LILA, с собственной барной лабораторией и футуристическим интерьером.",
       "lat": 55.769495,
       "lon": 37.632475,
-      "post": "https://t.me/HoppingBar/60",
-      "source": "https://insiderbar.com/",
-      "telepub_id": "Б8",
-      "active": true
+      "post": "https://t.me/HoppingBar/60"
     },
     {
       "id": "butler",
       "name": "Butler The Japanese Bar",
-      "address": "Селивёрстов пер., 2/24 (ул. Сретенка, 24/2с1)",
       "district": "Красносельский",
+      "address": "Селивёрстов пер., 2/24 (ул. Сретенка, 24/2с1)",
       "categories": [
         "Коктейли",
         "Камерный бар",
@@ -395,16 +329,13 @@
       "summary": "Камерный японский бар рядом с Сухаревской. В карте коктейльная классика и авторские вариации.",
       "lat": 55.769869,
       "lon": 37.632763,
-      "post": "https://t.me/HoppingBar/58",
-      "source": "https://yandex.com/maps/org/butler_the_japanese_bar/32925348782/",
-      "telepub_id": "Б7",
-      "active": true
+      "post": "https://t.me/HoppingBar/58"
     },
     {
       "id": "the-bix",
       "name": "The Bix",
-      "address": "Большой Козихинский пер., 9/12",
       "district": "Пресненский",
+      "address": "Большой Козихинский пер., 9/12",
       "categories": [
         "Коктейли",
         "Музыка"
@@ -412,16 +343,13 @@
       "summary": "Джаз-бар в стилистике 1920-х, с классическими коктейлями и живыми выступлениями.",
       "lat": 55.762991,
       "lon": 37.596687,
-      "post": "https://t.me/HoppingBar/56",
-      "source": "https://thebix.bar/",
-      "telepub_id": "Б6",
-      "active": true
+      "post": "https://t.me/HoppingBar/56"
     },
     {
       "id": "knorozov",
       "name": "Кнорозов",
-      "address": "Пятницкая ул., 59/19с5",
       "district": "Замоскворечье",
+      "address": "Пятницкая ул., 59/19с5",
       "categories": [
         "Коктейли",
         "Камерный бар"
@@ -429,16 +357,13 @@
       "summary": "Мескалерия с коктейлями на основе агавовых дистиллятов. Вход через Tacobar.",
       "lat": 55.733219,
       "lon": 37.627786,
-      "post": "https://t.me/HoppingBar/54",
-      "source": "https://knorozov.ru/",
-      "telepub_id": "Б5",
-      "active": true
+      "post": "https://t.me/HoppingBar/54"
     },
     {
       "id": "meow",
       "name": "MEOW Bar",
-      "address": "ул. Кузнецкий Мост, 19с1",
       "district": "Мещанский",
+      "address": "ул. Кузнецкий Мост, 19с1",
       "categories": [
         "Коктейли",
         "Кухня"
@@ -446,16 +371,13 @@
       "summary": "Коктейльный бар с кухней. Вход через арку до конца и направо.",
       "lat": 55.762309,
       "lon": 37.625837,
-      "post": "https://t.me/HoppingBar/52",
-      "source": "https://meow.bar/en",
-      "telepub_id": "Б4",
-      "active": true
+      "post": "https://t.me/HoppingBar/52"
     },
     {
       "id": "mendeleev",
       "name": "Mendeleev. Bar & Music",
-      "address": "ул. Петровка, 20/1",
       "district": "Тверской",
+      "address": "ул. Петровка, 20/1",
       "categories": [
         "Коктейли",
         "Музыка"
@@ -463,16 +385,13 @@
       "summary": "Коктейльный бар с живой музыкой и диджейскими сетами.",
       "lat": 55.764222,
       "lon": 37.617321,
-      "post": "https://t.me/HoppingBar/48",
-      "source": "https://mendeleev.bar/",
-      "telepub_id": "Б3",
-      "active": true
+      "post": "https://t.me/HoppingBar/48"
     },
     {
       "id": "drunk-punk",
       "name": "Drunk Punk Bar",
-      "address": "Нижний Сусальный пер., 5с2",
       "district": "Басманный",
+      "address": "Нижний Сусальный пер., 5с2",
       "categories": [
         "Пиво",
         "Музыка"
@@ -480,16 +399,13 @@
       "summary": "Бар с крафтовым пивом и камерными выступлениями в цокольном этаже у Курской.",
       "lat": 55.760444,
       "lon": 37.662353,
-      "post": "https://t.me/HoppingBar/46",
-      "source": "https://yandex.com/maps/org/drank_pank_bar/1730982835/",
-      "telepub_id": "Б2",
-      "active": true
+      "post": "https://t.me/HoppingBar/46"
     },
     {
       "id": "fonoteca",
       "name": "Fonoteca Listening Bar",
-      "address": "Кривоколенный пер., 7",
       "district": "Басманный",
+      "address": "Кривоколенный пер., 7",
       "categories": [
         "Коктейли",
         "Музыка",
@@ -498,10 +414,133 @@
       "summary": "Бар на нижнем этаже ресторана Flâner с винилом и аудиосистемой Hi-Fi.",
       "lat": 55.76224,
       "lon": 37.63598,
-      "post": "https://t.me/HoppingBar/44",
-      "source": "https://flanermoscow.ru/fonoteca",
-      "telepub_id": "Б1",
-      "active": true
+      "post": "https://t.me/HoppingBar/44"
+    },
+    {
+      "id": "dry-wet",
+      "name": "Dry & Wet",
+      "district": "Тверской",
+      "address": "ул. Тверская, 27с1",
+      "categories": [
+        "Коктейли",
+        "Музыка"
+      ],
+      "summary": "Коктейльный бар на Тверской с несколькими залами и музыкальной программой.",
+      "lat": 55.768248,
+      "lon": 37.598339,
+      "post": "https://t.me/HoppingBar/106"
+    },
+    {
+      "id": "nightcall",
+      "name": "Nightcall",
+      "district": "Басманный",
+      "address": "ул. Спартаковская, 3с3",
+      "categories": [
+        "Коктейли",
+        "Музыка"
+      ],
+      "summary": "Бар во флигеле усадьбы с коктейлями и музыкальными вечерами.",
+      "lat": 55.770487,
+      "lon": 37.670789,
+      "post": "https://t.me/HoppingBar/108"
+    },
+    {
+      "id": "verve",
+      "name": "VERVE",
+      "district": "Басманный",
+      "address": "ул. Покровка, 6",
+      "categories": [
+        "Коктейли",
+        "Музыка"
+      ],
+      "summary": "Бар с коктейлями, живой музыкой и кабаре. Вход через арку с Покровки.",
+      "lat": 55.758682,
+      "lon": 37.642069,
+      "post": "https://t.me/HoppingBar/110"
+    },
+    {
+      "id": "schrodinger",
+      "name": "Кот Шрёдингера",
+      "district": "Тверской",
+      "address": "ул. Большая Дмитровка, 32с1",
+      "categories": [
+        "Коктейли",
+        "Камерный бар"
+      ],
+      "summary": "Коктейльный бар с залом в бывшем бомбоубежище.",
+      "lat": 55.7656,
+      "lon": 37.610844,
+      "post": "https://t.me/HoppingBar/112"
+    },
+    {
+      "id": "city-space",
+      "name": "City Space",
+      "district": "Замоскворечье",
+      "address": "Космодамианская наб., 52с6, 34-й этаж",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Панорамный коктейльный бар и ресторан на 34-м этаже Swissôtel Красные Холмы.",
+      "lat": 55.73326,
+      "lon": 37.644603,
+      "post": "https://t.me/HoppingBar/114"
+    },
+    {
+      "id": "method",
+      "name": "Method Beer & Munchies",
+      "district": "Таганский",
+      "address": "Товарищеский пер., 4с5",
+      "categories": [
+        "Крафтовое пиво",
+        "Кухня"
+      ],
+      "summary": "Пивной бар с сидром, медовухой и закусками в здании бывшей керамической фабрики.",
+      "lat": 55.741532,
+      "lon": 37.659982,
+      "post": "https://t.me/HoppingBar/116"
+    },
+    {
+      "id": "green-dog",
+      "name": "Зелёная Собака",
+      "district": "Тверской",
+      "address": "ул. Кузнецкий Мост, 3с2",
+      "categories": [
+        "Вино",
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Винно-коктейльный бар с авторской кухней и рисунками по мотивам легенд Кузнецкого Моста.",
+      "lat": 55.761457,
+      "lon": 37.617222,
+      "post": "https://t.me/HoppingBar/118"
+    },
+    {
+      "id": "koza-sukharevskaya",
+      "name": "Коза Бар на Сухаревской",
+      "district": "Мещанский",
+      "address": "Большая Сухаревская пл., 1/2с1",
+      "categories": [
+        "Пиво"
+      ],
+      "summary": "Крафтовый бар у Сухаревской с разливным пивом, холодильниками с банками и бутылками и открытой верандой.",
+      "lat": 55.773049,
+      "lon": 37.632952,
+      "post": ""
+    },
+    {
+      "id": "pod-muhoy",
+      "name": "Под Мухой",
+      "district": "Тверской",
+      "address": "Страстной бульвар, 6с2",
+      "categories": [
+        "Коктейли",
+        "Кухня"
+      ],
+      "summary": "Бар во дворах Страстного бульвара. В баре подают коктейли и лапшу, которую можно собрать из компонентов меню.",
+      "lat": 55.765645,
+      "lon": 37.609281,
+      "post": ""
     }
   ]
 }
